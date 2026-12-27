@@ -3,7 +3,6 @@ name = "corelayout"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"
-publish = false
 description = "Query Windows CPU sets and select process defaults from safe Rust"
 documentation = "https://docs.rs/corelayout"
 readme = "README.md"
