@@ -37,7 +37,7 @@ fn replace_clear_and_restore_process_defaults() -> io::Result<()> {
         }
     }
     corelayout::set_process_default_cpu_sets(&[])?;
-    assert!(corelayout::process_default_cpu_sets()?.is_empty());
+    assert_eq!(corelayout::process_default_cpu_sets()?, []);
     corelayout::set_process_default_cpu_sets(&previous)?;
     assert_eq!(corelayout::process_default_cpu_sets()?, previous);
     Ok(())
